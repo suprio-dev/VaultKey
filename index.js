@@ -11,6 +11,7 @@ let copyBtn = document.querySelector("#copyBtn");
 let strengthLabel = document.querySelector("#strengthLabel");
 let strengthBar = document.querySelector("#strengthBar");
 let errorMessage = document.querySelector("#errorMessage");
+let UserChoiceInput = document.querySelector("#UserChoiceInput");
 let counter = 0, charEnsure = "";
 let characterPool = [];
 const similarChars = "O0oIl1!S5Z2B8G6q9Duv";
@@ -100,6 +101,10 @@ generateBtn.addEventListener('click', (e) => {
 
 })
 
+UserChoiceInput.addEventListener('click',(e)=>{
+  if(e.target.closest("label"))
+  errorMessage.classList.add("hidden");
+})
 
 
 function generatePassword(isClickedExcludeSimilar) {
